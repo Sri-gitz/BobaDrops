@@ -1,0 +1,48 @@
+.title {
+    font-family: 'Spicy Rice', cursive;
+    font-size: 75px;
+    color: rgb(235, 188, 186);
+    text-align: center;
+    filter: drop-shadow(0 0 20px rgb(246, 193, 119));
+}
+
+.middle {
+    text-align: center;
+}
+
+.boba-pic {
+    border: 5px solid rgb(235, 111, 146);
+}
+
+
+.def {
+    font-family: 'jetbrains mono', monospace;
+    font-size: 15px;
+    color: rgb(224, 222, 244);
+}
+
+.subtitle {
+    font-family: 'jetbrains mono', monospace;
+    font-size: 25px;
+    color: rgb(49, 116, 143);
+    text-align: center;
+}
+
+.strong {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 30px;
+    color: rgb(235, 188, 186);
+    text-align: center;
+}
+
+.under {
+    font-family: 'jetbrains mono', monospace;
+    font-size: 15px;
+    color: rgb(224, 222, 244);
+    
+}
+
+body {
+    background-color: rgb(31, 29, 46);
+
+}
