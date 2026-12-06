@@ -12,8 +12,20 @@
 
 .boba-pic {
     border: 5px solid rgb(235, 111, 146);
+    filter: blur(5px);
 }
 
+.boba-pic:hover {
+    animation: blurIN 1s ease-in forwards;
+    border: 5px solid rgb(235, 111, 146);
+    filter: blur(0px);
+}
+
+.boba-pic:active {
+    animation: blurIN 1s ease-in forwards;
+    border: 5px solid rgb(235, 111, 146);
+    filter: blur(0px);
+}
 
 .def {
     font-family: 'jetbrains mono', monospace;
@@ -45,4 +57,23 @@
 body {
     background-color: rgb(31, 29, 46);
 
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: (3, ifr);
+    gap: 15px;
+}
+
+@keyframes blurIN {
+
+    0% {
+        border: 5px solid rgb(235, 111, 146);
+        filter: blur(5px);
+    }
+
+    100% {
+        border: 5px solid rgb(235, 111, 146);
+        filter: blur(0px);
+    }
 }
